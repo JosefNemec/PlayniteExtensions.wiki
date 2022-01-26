@@ -7,3 +7,4 @@
 * [[Humble Store troubleshooting]]
 * [[Xbox Library troubleshooting]]
 * [[Amazon Games troubleshooting]]
+* [[Origin troubleshooting]]
