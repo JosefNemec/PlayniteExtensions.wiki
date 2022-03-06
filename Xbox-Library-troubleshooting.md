@@ -1,6 +1,6 @@
 ### Not all games are imported
 
-The game has to be started at least once to be properly picked by Playnite.
+Xbox integration can currently only imported games that have been started at least once prior to import.
 
 ### Side loaded UWP apps are not detected
 
