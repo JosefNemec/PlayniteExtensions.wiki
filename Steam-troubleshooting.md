@@ -23,6 +23,6 @@ The game will stay imported and you can change installation status to uninstalle
 
 ### Steam installation found
 
-Happen in cases where Steam installation is damaged in some way, reinstalling Steam client fixes the issue.
+Happens in cases where Steam installation is damaged in some way, reinstalling Steam client fixes the issue.
 
 It's been also pointed out recently that some not so legit game releases modify registry keys Steam plugin uses to detect Steam's installation and therefore break Steam integration plugin. The solution is to reinstall Steam client and stop using those game releases.
