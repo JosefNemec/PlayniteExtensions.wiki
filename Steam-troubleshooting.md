@@ -1,3 +1,10 @@
+### Additional accounts
+
+Additional accounts require you to specify Steam account ID and its associated API key. You can find out how to get account ID here: [[1]](https://www.ubisoft.com/en-gb/help/article/finding-your-steam-id/000060565) [[2]](https://support.nexon.net/hc/en-us/articles/360001118286-How-do-I-find-my-Steam-ID-) [[3]](https://help.daybreakgames.com/hc/en-us/articles/230631407-How-do-I-locate-my-Steam-ID-) and API key [here](https://steamcommunity.com/dev/apikey) (domain name can be anything).
+
+Account ID should look something like: `71561459052784710`  
+API key should look something like: `A98732C035AE5A8704D99D12B7152E08`
+
 ### Installed games are not detected
 
 Can happen if Steam installation is damaged in some way. Reinstalling Steam fixes the issue.
