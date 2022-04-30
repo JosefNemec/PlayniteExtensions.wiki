@@ -13,6 +13,10 @@ Can happen if Steam installation is damaged in some way. Reinstalling Steam fixe
 
 You need to obtain your own [API key](https://steamcommunity.com/dev/apikey) and configure it in Playnite. If Steam asks you for domain name to assign to a key, use any string.
 
+### Play time is not being imported
+
+You have play time information set to `private` on your Steam account. The solution is to make it public or provide [API key](https://steamcommunity.com/dev/apikey) in integration settings if you want to keep it private.
+
 ### No games are imported, but no error is shown
 
 It means that you are using private Steam account without providing your own API key. Either provide API key or set account library to `Public` status (`Game details` section in Steam privacy settings).
