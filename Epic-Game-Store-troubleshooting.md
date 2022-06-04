@@ -23,3 +23,7 @@ You can set only specific games to run directly without Epic client. To do so:
 - Uncheck "Managed by library plugin" option
 - Set play action to "Executable" type
 - Change "Path" variable to game's executable path
+
+### Some installed games not detected as installed
+
+Reinstall affected games to fix the issues. Usually happens when Epic's config files are damaged or when user tries to move games manually between disk drives.
