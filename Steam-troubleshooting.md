@@ -32,7 +32,7 @@ The workaround is:
 
 The game will stay imported and you can change installation status to uninstalled manually.
 
-### Steam installation found
+### Steam installation not found
 
 Happens in cases where Steam installation is damaged in some way, reinstalling Steam client fixes the issue.
 
