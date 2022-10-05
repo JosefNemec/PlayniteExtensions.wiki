@@ -8,7 +8,7 @@ Playnite doesn't support side loaded games/apps. Only games/apps installed using
 
 ### Supported systems
 
-Import of installed games is only supported on Windows 10. Windows 8 version of Microsoft Store is not supported.
+Import of installed games is only supported on Windows 10/11. Windows 8 version of Microsoft Store is not supported.
 
 ### Installation of console titles
 
