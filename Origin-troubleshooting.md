@@ -1,3 +1,7 @@
+### EA Play / GamePass games are not imported
+
+Currently only import of owned games is supported. EA Play games have to be imported [manually](https://github.com/JosefNemec/Playnite/wiki/Adding-games-manually).
+
 ### Games bought via Epic don't start properly
 
 This is an issue in Epic launcher. It takes a while for Epic launcher to recognize that you own those games after starting it (you can actually see them show as unavailable sometimes in Epic's library view), so doing cold startup will usually fail because of it. Nothing we can do about it. 
