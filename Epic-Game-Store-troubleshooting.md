@@ -27,3 +27,7 @@ You can set only specific games to run directly without Epic client. To do so:
 ### Some installed games not detected as installed
 
 Reinstall affected games to fix the issues. Usually happens when Epic's config files are damaged or when user tries to move games manually between disk drives and incorrectly mods files in `c:\ProgramData\Epic\EpicGamesLauncher\Data\Manifests\`, which Epic plugin uses to detect which and where games are installed.
+
+### EA games not importing
+
+Games by EA require EA app to launch, so Epic plugin intentionally doesn't import them to prevent duplicates. Use EA app integration plugin to import these games. You might need to launch EA games at least once from Epic client to get them linked with your EA account.
