@@ -10,7 +10,7 @@ The other potential issue is that you are running wrong "version" of the game. O
 
 ### Play time not importing correctly
 
-Can occur if a game is played via EA Play subscription. There is not fix for now. The workaround is to manually fix play time and disable forced time sync in Playnite's general settings.
+Can occur if a game is played via EA Play subscription. There is no fix for now. The workaround is to manually fix play time and disable forced time sync in Playnite's general settings.
 
 ### Some games are imported multiple times
 
