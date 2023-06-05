@@ -1,5 +1,6 @@
 ### Authentication being lost after some time
-For now I recommend syncing your library and then switching settings back to importing only installed games (disabling connect account option). You will need to switch to full sync only when you add new game to your account.
+
+For now we recommend syncing your library and then switching settings back to importing only installed games (disabling connect account option). You will need to switch to full sync only when you add new game to your account.
 
 This shouldn't be a big problem since new games are being added to battle.net very rarely.
 
