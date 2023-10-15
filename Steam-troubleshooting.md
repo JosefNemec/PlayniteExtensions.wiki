@@ -21,6 +21,12 @@ You have play time information set to `private` on your Steam account. The solut
 
 It means that you are using private Steam account without providing your own API key. Either provide API key or set account library to `Public` status (`Game details` section in Steam privacy settings).
 
+### Long delay after launching a game before it actually starts
+
+It's Steam bug https://steamcommunity.com/discussions/forum/1/3758849893331908378/
+
+Disabling iGPU fixes it, nothing we can do about it.
+
 ### Some games not being imported
 
 Playnite is currently unable to import games with `Profiles Features Limited` flag. See issue [#910](https://github.com/JosefNemec/Playnite/issues/910) for more information.
