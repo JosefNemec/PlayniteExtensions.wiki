@@ -25,7 +25,7 @@ It means that you are using private Steam account without providing your own API
 
 It's Steam bug https://steamcommunity.com/discussions/forum/1/3758849893331908378/
 
-Disabling iGPU fixes it, nothing we can do about it.
+Disabling integrated GPU fixes it, nothing we can do about it.
 
 ### Some games not being imported
 
