@@ -1,6 +1,6 @@
 ### EA Play / GamePass games are not imported
 
-Currently only import of owned games is supported. EA Play games have to be imported [manually](https://github.com/JosefNemec/Playnite/wiki/Adding-games-manually).
+Currently only import of owned games is supported. EA Play games have to be imported [manually](https://api.playnite.link/docs/manual/library/games/addingGames.html#manually).
 
 ### Games bought via Epic don't start properly
 
