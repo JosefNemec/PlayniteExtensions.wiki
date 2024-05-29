@@ -17,3 +17,7 @@ Imported 360 and One games can't be installed or run from Playnite for obvious r
 ### GFWL PC games are imported as 360 games
 
 Microsoft's API doesn't recognize GFWL as a separate platform and reports those games as 360 titles. The only solution is to manually hide them.
+
+### EA Play games are not imported
+
+EA Play games have to be imported [manually](https://api.playnite.link/docs/manual/library/games/addingGames.html#manually).
