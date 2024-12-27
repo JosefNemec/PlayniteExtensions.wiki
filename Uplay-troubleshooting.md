@@ -7,6 +7,9 @@ Ubisoft Connect client has to be started at least once (and user must be logged 
 
 If you are still having issues then try deleting `c:\Program Files (x86)\Ubisoft\Ubisoft Game Launcher\cache\configuration\configurations` file, restarting Uplay and then try import in Playnite again. 
 
+### Uninstalled games not importing properly #2
+If you used Chocolatey or Scoop to install Ubisoft Connect, you may end up with missing registry keys that Ubisoft installer normally generates and Ubisoft integration uses to properly detect launcher's install location. Solution is to use standard Ubisoft Connect installer and not these alternative installation methods.
+
 ### Newly bought games not being imported
 Ubisoft Connect has to be started at least once after new game is added to your account for Playnite to properly recognize it.
 
