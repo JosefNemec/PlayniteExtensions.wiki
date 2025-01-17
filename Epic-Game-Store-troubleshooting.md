@@ -1,3 +1,7 @@
+### Plugin wrongly reporting that user is not authenticated 
+
+Login on Epic's website or in the official EGS client to accept new EULA changes to fix the issue. [[1]](https://github.com/JosefNemec/PlayniteExtensions/issues/435#issuecomment-2597738959)
+
 ### Login leads to profile page instead of signing-in
 
 Update to the latest 8.12+ version of Playnite. This version is only available as an update (you can manually check for an update from Help menu).
