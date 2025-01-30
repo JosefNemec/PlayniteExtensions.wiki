@@ -4,7 +4,7 @@ Login on Epic's website or in the official EGS client to accept new EULA changes
 
 ### Login failing on various errors messages
 
-Seems to be caused by some network/ISP/Epic issue based on reports from multiple people. Using VPN (or not using it, I know) seems to fix it. [[1]](https://github.com/JosefNemec/PlayniteExtensions/issues/437) [[2]](https://github.com/JosefNemec/PlayniteExtensions/issues/432)
+Seems to be caused by some network/ISP/Epic issue based on reports from multiple people. Using VPN (or not using it) seems to fix the issue. [[1]](https://github.com/JosefNemec/PlayniteExtensions/issues/437) [[2]](https://github.com/JosefNemec/PlayniteExtensions/issues/432)
 
 ### Login leads to profile page instead of signing-in
 
