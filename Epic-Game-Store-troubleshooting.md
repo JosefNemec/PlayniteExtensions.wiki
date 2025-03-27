@@ -39,3 +39,7 @@ Reinstall affected games to fix the issues. Usually happens when Epic's config f
 ### EA games not importing
 
 Games by EA require EA app to launch, so Epic plugin intentionally doesn't import them to prevent duplicates. Use EA app integration plugin to import these games. You might need to launch EA games at least once from Epic client to get them linked with your EA account.
+
+### "Application is not owned" error on game startup
+
+Epic client issue, log our and back in the EGS client to fix the issue.
