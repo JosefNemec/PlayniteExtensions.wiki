@@ -4,6 +4,7 @@ EA changed something on their backend so the plugin will need to be updated. Pro
 
 I personally do not plan to work on EA plugin anymore. I simply do not have time and energy to keep maintaining it with all other stuff I have to do on this project. If anybody wants to take over the plugin and keep maintaining it, let me know (ideally via Discord).
 
+https://github.com/JosefNemec/PlayniteExtensions/issues/448
 
 ### EA Play / GamePass games are not imported
 
