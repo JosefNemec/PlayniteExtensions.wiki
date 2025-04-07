@@ -1,3 +1,10 @@
+### Plugin not working
+
+EA changed something on their backend so the plugin will need to be updated. Probably because they are planning to completely [shutdown](https://help.ea.com/en/help/ea/ea-app/update-operating-system-for-ea-app/) Origin on April 17th and since EA plugin currently uses Origin APIs, this is issue for the plugin.
+
+I personally do not plan to work on EA plugin anymore. I simply do not have time and energy to keep maintaining it with all other stuff I have to do on this project. If anybody wants to take over the plugin and keep maintaining it, let me know (ideally via Discord).
+
+
 ### EA Play / GamePass games are not imported
 
 Currently only import of owned games is supported. EA Play games have to be imported [manually](https://api.playnite.link/docs/manual/library/games/addingGames.html#manually).
