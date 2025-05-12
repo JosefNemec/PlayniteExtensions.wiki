@@ -1,6 +1,15 @@
 ### Additional accounts
 
-Additional accounts require you to specify Steam account ID and its associated API key. You can find out how to get account ID here: [[1]](https://www.ubisoft.com/en-gb/help/article/finding-your-steam-id/000060565) [[2]](https://support.nexon.net/hc/en-us/articles/360001118286-How-do-I-find-my-Steam-ID-) [[3]](https://help.daybreakgames.com/hc/en-us/articles/230631407-How-do-I-locate-my-Steam-ID-) and API key [here](https://steamcommunity.com/dev/apikey) (domain name can be anything).
+Additional accounts require you to specify Steam account ID and its associated API key. You can find out how to get account ID here: [[1]](https://help.steampowered.com/en/faqs/view/2816-BE67-5B69-0FEC) [[2]](https://www.ubisoft.com/en-gb/help/article/finding-your-steam-id/000060565) [[3]](https://help.daybreakgames.com/hc/en-us/articles/230631407-How-do-I-locate-my-Steam-ID-) and API key [here](https://steamcommunity.com/dev/apikey) (domain name can be anything).
+
+Account ID should look something like: `71561459052784710`  
+API key should look something like: `A98732C035AE5A8704D99D12B7152E08`
+
+### API key login
+
+You can obtain API key from Valve [here](https://steamcommunity.com/dev/apikey) (use anything as domain name).
+
+You can find out how to get account ID here: [[1]](https://help.steampowered.com/en/faqs/view/2816-BE67-5B69-0FEC) [[2]](https://www.ubisoft.com/en-gb/help/article/finding-your-steam-id/000060565) [[3]](https://help.daybreakgames.com/hc/en-us/articles/230631407-How-do-I-locate-my-Steam-ID-)
 
 Account ID should look something like: `71561459052784710`  
 API key should look something like: `A98732C035AE5A8704D99D12B7152E08`
