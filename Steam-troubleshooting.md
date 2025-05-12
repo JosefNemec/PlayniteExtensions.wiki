@@ -5,6 +5,10 @@ Additional accounts require you to specify Steam account ID and its associated A
 Account ID should look something like: `71561459052784710`  
 API key should look something like: `A98732C035AE5A8704D99D12B7152E08`
 
+### Should I use Web or API login?
+
+API key login is generally more reliable. [Limited Steam accounts](https://help.steampowered.com/en/faqs/view/71D3-35C2-AD96-AA3A) are not eligible for Steam API key and have to use web login method.
+
 ### API key login
 
 You can obtain API key from Valve [here](https://steamcommunity.com/dev/apikey) (use anything as domain name).
