@@ -7,7 +7,7 @@ API key should look something like: `A98732C035AE5A8704D99D12B7152E08`
 
 ### Should I use Web or API login?
 
-It generally shouldn't matter but API key login is more reliable. [Limited Steam accounts](https://help.steampowered.com/en/faqs/view/71D3-35C2-AD96-AA3A) are not eligible for Steam API key and have to use web login method.
+It generally shouldn't matter but API key login should be in theory more reliable. [Limited Steam accounts](https://help.steampowered.com/en/faqs/view/71D3-35C2-AD96-AA3A) are not eligible for Steam API key and have to use web login method.
 
 ### API key login
 
