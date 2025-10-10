@@ -42,12 +42,14 @@ Disabling integrated GPU fixes it, nothing we can do about it.
 
 ### Some games not being imported
 
-Playnite is currently unable to import games with `Profiles Features Limited` flag. See issue [#910](https://github.com/JosefNemec/Playnite/issues/910) for more information.
+Most likely an issue with Steam API not reporting those games as part of your library. Has been known to happen with some free games. You can test whether it's an API issue or not by navigating to this url in your browser: `https://api.steampowered.com/IPlayerService/GetOwnedGames/v0001/?key={0}&include_appinfo=1&include_played_free_games=1&format=json&steamid={1}&skip_unvetted_apps=0&include_free_sub=1`. Replace `{0}` with your API key and `{1}` with your Steam account ID. You can also try switching between web login and API login.
 
-The workaround is:
-1) Start installation of such game
+General workaround for some games not being imported is:
+1) Install the game
 2) Update library in Playnite
-3) Cancel download or uninstall the game
+3) The game will get imported as installed
+4) Uninstall the game
+5) The game will stay import in Playnite and should have install state updated from that point
 
 The game will stay imported and you can change installation status to uninstalled manually.
 
