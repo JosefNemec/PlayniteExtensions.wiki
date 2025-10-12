@@ -48,13 +48,13 @@ You can import these games "manually" by setting extra game IDs to import via ad
 
 ### Importing games manually
 
-You can set specific game IDs to be imported manually via advanced tab. Steam plugin will import these as if they were part of your Steam library. The id is a number you can get from store page url. For example, for game Trackmania United it's `7200`, as you can see in its store url: `https://store.steampowered.com/app/7200/Trackmania_United_Forever/`
+You can set specific game IDs to be imported manually via advanced tab. Steam plugin will import these as if they were part of your Steam library. The id is a number you can get from store page url. For example, for game Trackmania United Forever it's `7200`, as you can see in its store url: `https://store.steampowered.com/app/7200/Trackmania_United_Forever/`
 
-The list should include single game id on each line, for example:
+The list should include single game id on each line and game name separated by `;`, for example:
 ```
-7200
-34900
-420
+7200;Trackmania United Forever
+34900;Bad Rats: the Rats' Revenge
+420;Half-Life 2: Episode Two
 ```
 
 ### Steam installation not found
