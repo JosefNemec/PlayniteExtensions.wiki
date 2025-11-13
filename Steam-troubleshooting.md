@@ -57,6 +57,14 @@ The list should include single game id on each line and game name separated by `
 420;Half-Life 2: Episode Two
 ```
 
+You can also drag and drop games directly from Steam's game list into this field, which results in different syntax that also works:
+
+```
+TrackMania United Forever: https://store.steampowered.com/app/7200
+Half-Life 2: https://store.steampowered.com/app/220
+Team Fortress 2: https://store.steampowered.com/app/440
+```
+
 ### Steam installation not found
 
 Happens in cases where Steam installation is damaged in some way, reinstalling Steam client fixes the issue.
