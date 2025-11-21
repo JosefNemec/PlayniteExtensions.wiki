@@ -7,7 +7,7 @@ API key should look something like: `A98732C035AE5A8704D99D12B7152E08`
 
 ### Should I use Web or API login?
 
-It generally shouldn't matter but API key login should be in theory more reliable. [Limited Steam accounts](https://help.steampowered.com/en/faqs/view/71D3-35C2-AD96-AA3A) are not eligible for Steam API key and have to use web login method. Try switching between these two options if you have "random" issues with library sync.
+Web login gets more of your Steam library, including uninstalled and unplayed free games and demos, and Family Sharing games. Use the API key method only if you prefer not to log into Steam in the Playnite embedded browser.
 
 ### API key login
 
@@ -22,18 +22,6 @@ API key should look something like: `A98732C035AE5A8704D99D12B7152E08`
 
 Can happen if Steam installation is damaged in some way. Reinstalling Steam fixes the issue.
 
-### Game import fails if Steam's library visibility is set to "Private"
-
-You need to obtain your own [API key](https://steamcommunity.com/dev/apikey) and configure it in Playnite. If Steam asks you for domain name to assign to a key, use any string.
-
-### Play time is not being imported
-
-You have play time information set to `private` on your Steam account. The solution is to make it public or provide [API key](https://steamcommunity.com/dev/apikey) in integration settings if you want to keep it private.
-
-### No games are imported, but no error is shown
-
-It means that you are using private Steam account without providing your own API key. Either provide API key or set account library to `Public` status (`Game details` section in Steam privacy settings).
-
 ### Long delay after launching a game before it actually starts
 
 It's Steam bug https://steamcommunity.com/discussions/forum/1/3758849893331908378/
@@ -44,7 +32,7 @@ Disabling integrated GPU fixes it, nothing we can do about it.
 
 Most likely an issue with Steam API not reporting those games as part of your library. Has been known to happen with some free games. You can test whether it's an API issue or not by navigating to this url in your browser: `https://api.steampowered.com/IPlayerService/GetOwnedGames/v0001/?key={0}&include_appinfo=1&include_played_free_games=1&format=json&steamid={1}&skip_unvetted_apps=0&include_free_sub=1`. Replace `{0}` with your API key and `{1}` with your Steam account ID. You can also try switching between web login and API login.
 
-You can import these games "manually" by setting extra game IDs to import via advanced tab in Steam plugin's settings.
+Solution is to use web login method instead or you can import these games "manually" by setting extra game IDs to import via advanced tab in Steam plugin's settings.
 
 ### Importing games manually
 
