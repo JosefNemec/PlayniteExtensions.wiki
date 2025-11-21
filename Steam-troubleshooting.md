@@ -30,9 +30,11 @@ Disabling integrated GPU fixes it, nothing we can do about it.
 
 ### Some games not being imported
 
-Most likely an issue with Steam API not reporting those games as part of your library. Has been known to happen with some free games. You can test whether it's an API issue or not by navigating to this url in your browser: `https://api.steampowered.com/IPlayerService/GetOwnedGames/v0001/?key={0}&include_appinfo=1&include_played_free_games=1&format=json&steamid={1}&skip_unvetted_apps=0&include_free_sub=1`. Replace `{0}` with your API key and `{1}` with your Steam account ID. You can also try switching between web login and API login.
+Most likely an issue with Steam API not reporting those games as part of your library. Has been known to happen with some free games.
 
 Solution is to use web login method instead or you can import these games "manually" by setting extra game IDs to import via advanced tab in Steam plugin's settings.
+
+You can test whether it's an API issue or not by navigating to this url in your browser: `https://api.steampowered.com/IPlayerService/GetOwnedGames/v0001/?key={0}&include_appinfo=1&include_played_free_games=1&format=json&steamid={1}&skip_unvetted_apps=0&include_free_sub=1`. Replace `{0}` with your API key and `{1}` with your Steam account ID. You can also try switching between web login and API login.
 
 ### Importing games manually
 
