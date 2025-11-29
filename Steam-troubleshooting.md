@@ -9,6 +9,10 @@ API key should look something like: `A98732C035AE5A8704D99D12B7152E08`
 
 Web login gets more of your Steam library, including uninstalled and unplayed free games and demos, and Family Sharing games. Use the API key method only if you prefer not to log into Steam in the Playnite embedded browser.
 
+### Web login method loop
+
+If you are stuck in infinite login loop when using web login authentication method, try clearing web case via Playnite's advanced settings.
+
 ### API key login
 
 You can obtain API key from Valve [here](https://steamcommunity.com/dev/apikey) (use anything as domain name).
