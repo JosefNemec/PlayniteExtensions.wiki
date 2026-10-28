@@ -1,10 +1,1 @@
-* [[Steam troubleshooting]]
-* [[GOG troubleshooting]]
-* [[Battle.net troubleshooting]]
-* [[Uplay troubleshooting]]
-* [[Epic Game Store troubleshooting]]
-* [[Bethesda troubleshooting]]
-* [[Humble Store troubleshooting]]
-* [[Xbox Library troubleshooting]]
-* [[Amazon Games troubleshooting]]
-* [[Origin troubleshooting]]
+Moved to https://codeberg.org/CrowIsTaken/PlayniteExtensions/wiki
